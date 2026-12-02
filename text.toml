@@ -84,7 +84,7 @@ morphemes = [
 [[line]]
 source = "Uagutsitulli uumassuseqaramik."
 translation = "We too are alive."
-words = ["uagutsitullu", "uumassuseqaramik"]
+words = ["uagutsitulli", "uumassuseqaramik"]
 morphemes = [
 ["?"],
 ["kl/base/v/uuma", "kl/affix/vn/ccusiq", "kl/affix/nv/-qaq", "?"]
