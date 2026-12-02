@@ -1,0 +1,93 @@
+[text]
+key         = "aarnuaq"
+title       = "Aarnuaq - Nanook"
+language    = "kl"
+collection  = "music"
+orthography = "new"
+
+
+[[line]]
+source = "Eqqaamajuk inuppassuit akornanniippugut ullut tamaasa."
+translation = "Remember we are together amongst so many people every day."
+words = ["eqqaamajuk", "inuppassuit", "akornanniippugut", "ullut", "tamaasa"]
+morphemes = [
+["?", "kl/ending/v/IMP.2sg/3sg"],
+["kl/base/n/inuk", "kl/affix/nn/(q)vakcuaq", "?"],
+["kl/base/n/akunnəq", "?", "kl/declitic/locv/ət", "kl/ending/v/IND.1pl"],
+["kl/base/n/umluq", "kl/ending/n/ABS.pl"],
+["?"]
+]
+
+[[line]]
+source = "Pisooqataavugut siuarsaqataallutalu ikioqatigiikkatta."
+translation = "We are so rich and we keep going together because we help each other."
+words = ["pisooqataavugut", "siuarsaqataallutalu", "ikioqatigiikkatta"]
+morphemes = [
+["kl/base/v/pi", "kl/affix/vv/ðuuq", "kl/affix/vn/-qatə", "kl/affix/nv/-u", "kl/ending/v/IND.1pl"],
+["?", "kl/affix/vv/saq", "kl/affix/vn/-qatə", "kl/affix/nv/-u", "?", "kl/enclitic/lu"],
+["kl/base/v/ikiuq", "kl/affix/vn/-qatə", "kl/affix/nv/-giik", "?"]
+]
+
+[[line]]
+source = "Eqqanniippoq aarnuaq piga."
+translation = "My amulet is with me."
+words = ["eqqanniippoq", "aarnuaq", "pigaa"]
+morphemes = [
+["kl/base/n/ətqaq", "kl/ending/n/LOC.1sg/sg", "kl/declitic/locv/ət", "kl/ending/v/IND.3sg"],
+["?"],
+["kl/base/n/pi", "?"]
+]
+
+[[line]]
+source = "Ingerlateqqikkusutara ilinnut."
+translation = "Wanting it to be used again to help you."
+words = ["ingerlateqqikkusutara", "ilinnut"]
+morphemes = [
+["?", "kl/affix/vv/tət", "kl/affix/vv/nqik", "kl/affix/vv/(q)gusuk", "kl/affix/vn/-ðaq", "kl/ending/n/ABS.1sg/sg"],
+["?"]
+]
+
+[[line]]
+source = "Sunniutaalluarta inooqatitsinnut pisariaqarmat allanngueqataanissaq."
+translation = "We must influence each other, for change is needed."
+words = ["sunniutaalluarta", "inooqatitsinnut", "pisariaqarmat", "allanngueqataanissaq"]
+morphemes = [
+["?", "kl/affix/vv/-(cc)ut(ə)", "kl/affix/vn/-ðaq", "kl/affix/nv/-u", "kl/affix/vv/(l)luaq", "kl/endings/v/IMP.1pl"],
+["kl/base/n/inuk", "kl/affix/nv/-u",  "kl/affix/vn/-qatə", "?"],
+["kl/base/v/pi", "kl/affix/vv/ðarijaqaq", "?"],
+["kl/base/n/atla", "kl/affix/nv/ŋŋuq", "kl/affix/vv/-vik", "kl/affix/vn/-qatə", "kl/affix/nv/-u", "kl/affix/vn/nəq", "kl/affix/nn/kcaq", "kl/ending/n/ABS.sg"]
+]
+
+[[line]]
+source = "Ingerlaqqilluta makitta nukivut atorlugit sapinngisamik ilumoorniartumik."
+translation = "We must wake up and go forward, able to use our strenth for the truth."
+words = ["ingerlaqqilluta", "makitta", "nukivut", "atorlugit", "sapinngisamik", "ilumoortumik"]
+morphemes = [
+["?", "kl/affix/vv/nqik", "?"],
+["kl/base/v/makət", "kl/endings/v/IMP.1pl"],
+["kl/base/n/nukək", "kl/endings/n/ABS.1pl/pl"],
+["kl/base/v/atuq", "?"],
+["kl/base/v/sapiq", "kl/affix/vv/ŋŋit", "kl/affix/vn/-ðaq", "?"],
+["?", "kl/affix/vv/niaq", "kl/affix/vn/ðuq", "?"]
+]
+
+[[line]]
+source = "Soorlu naasut sikkeraangata."
+translation = "Like when the flowers bloom."
+words = ["soorlu", "naasut", "sikkeraangata"]
+morphemes = [
+["kl/particle/suuqlu"],
+["?", "kl/ending/n/ABS.pl"],
+["?"]
+]
+
+[[line]]
+source = "Uagutsitulli uumassuseqaramik."
+translation = "We too are alive."
+words = ["uagutsitullu", "uumassuseqaramik"]
+morphemes = [
+["?"],
+["kl/base/v/uuma", "kl/affix/vn/ccusiq", "kl/affix/nv/-qaq", "?"]
+]
+#tags = []
+#comment = ""
